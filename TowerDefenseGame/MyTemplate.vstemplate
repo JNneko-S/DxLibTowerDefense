@@ -1,0 +1,27 @@
+<VSTemplate Version="3.0.0" xmlns="http://schemas.microsoft.com/developer/vstemplate/2005" Type="Project">
+  <TemplateData>
+    <Name>TowerDefenseGame</Name>
+    <Description>&lt;説明はありません。&gt;</Description>
+    <ProjectType>CSharp</ProjectType>
+    <ProjectSubType>
+    </ProjectSubType>
+    <SortOrder>1000</SortOrder>
+    <CreateNewFolder>true</CreateNewFolder>
+    <DefaultName>TowerDefenseGame</DefaultName>
+    <ProvideDefaultName>true</ProvideDefaultName>
+    <LocationField>Enabled</LocationField>
+    <EnableLocationBrowseButton>true</EnableLocationBrowseButton>
+    <CreateInPlace>true</CreateInPlace>
+    <Icon>__TemplateIcon.ico</Icon>
+  </TemplateData>
+  <TemplateContent>
+    <Project TargetFileName="TowerDefenseGame.csproj" File="TowerDefenseGame.csproj" ReplaceParameters="true">
+      <Folder Name="DLMW" TargetFolderName="DLMW">
+        <ProjectItem ReplaceParameters="false" TargetFileName="DxLibManageWrapper.dll">DxLibManageWrapper.dll</ProjectItem>
+        <ProjectItem ReplaceParameters="true" TargetFileName="DxLibManageWrapper.xml">DxLibManageWrapper.xml</ProjectItem>
+        <ProjectItem ReplaceParameters="false" TargetFileName="DxLibNativeWrapper.dll">DxLibNativeWrapper.dll</ProjectItem>
+      </Folder>
+      <ProjectItem ReplaceParameters="true" TargetFileName="Program.cs">Program.cs</ProjectItem>
+    </Project>
+  </TemplateContent>
+</VSTemplate>
