@@ -1,9 +1,12 @@
-﻿using DxLibManageWrapper;
+﻿using System.Diagnostics;
+using DxLibManageWrapper;
+using TowerDefenseGame.DLMW;
 
 namespace TowerDefenseGame;
 
-internal class Program
+internal class MainProgram
 {
+    
     private static void Main()
     {
         //	ウィンドウモードにする
@@ -24,6 +27,10 @@ internal class Program
         long LastTime = StartTime;
         double LowLimit = 0.0166666d; //60fps
         double HighLimit = 0.0333333d; //30fps
+        
+        
+        GameManager gameManager = new GameManager();
+        
 
         /*	初期化処理や読み込み処理などここまで	*/
 
@@ -45,7 +52,9 @@ internal class Program
             }
 
             LastTime = CurrentTime;
-
+            
+            gameManager.Paint();
+            
             //	キー入力の監視
             Input.UpdateAllKeyStates();
 
