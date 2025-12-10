@@ -19,7 +19,7 @@ public class Node
         
     }
 
-    public virtual void Paint()
+    public virtual void Paint(Vector2 cameraPosition, float zoom)
     {
         
     }

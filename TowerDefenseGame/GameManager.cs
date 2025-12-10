@@ -25,6 +25,11 @@ public class GameManager
         ChangeScene(SceneType.Debug01);
     }
 
+    public void Process()
+    {
+        currentScene?.Process();
+    }
+
     public void Paint()
     {
         currentScene?.Paint();

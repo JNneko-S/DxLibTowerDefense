@@ -53,6 +53,7 @@ internal class MainProgram
 
             LastTime = CurrentTime;
             
+            gameManager.Process();
             gameManager.Paint();
             
             //	キー入力の監視
